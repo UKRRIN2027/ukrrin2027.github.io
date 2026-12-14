@@ -369,6 +369,60 @@
             vertical-align: middle;
         }
 
+        /* Invited speakers */
+        .speaker-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 18px;
+            margin-top: 16px;
+        }
+        .speaker-card {
+            border: 2px solid var(--border-color);
+            border-left: 5px solid var(--accent-color);
+            border-radius: 6px;
+            padding: 16px 20px;
+            background: #fdfdfd;
+        }
+        .speaker-card h4 { margin: 0; color: var(--primary-color); font-size: 1.05rem; }
+        .speaker-card .role { margin: 2px 0 10px 0; color: var(--muted-color); font-size: 0.9rem; font-weight: 600; }
+        .speaker-card p { margin: 0; font-size: 0.95rem; }
+        table.programme .sub {
+            display: block;
+            font-size: 0.88rem;
+            color: var(--muted-color);
+        }
+
+        /* Partners */
+        .partner-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .partner-card {
+            border: 2px solid var(--border-color);
+            border-radius: 6px;
+            overflow: hidden;
+            background: #fdfdfd;
+            display: flex;
+            flex-direction: column;
+        }
+        .partner-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 130px;
+            padding: 16px;
+            border-bottom: 2px solid var(--border-color);
+        }
+        .partner-logo img { max-width: 100%; max-height: 100%; display: block; }
+        .partner-logo.railei { background: #272243; }
+        .partner-logo.spark { background: #ffffff; }
+        .partner-body { padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+        .partner-body h3 { margin: 0; }
+        .partner-body p { margin: 0; }
+        .partner-body .partner-link { margin-top: auto; font-weight: 600; }
+
         /* Contact */
         .contact-list { padding-left: 20px; }
 
@@ -452,6 +506,30 @@
                 </div>
                 <div style="text-align: center; margin-top: 24px;">
                     <a href="https://store.leeds.ac.uk/conferences-and-events/environment/institute-of-transport-studies/ukrrin-conference-2027" target="_blank" rel="noopener" class="btn">Register Now</a>
+                </div>
+            </section>
+
+            <section>
+                <h2>Our Partners</h2>
+                <p>We are grateful to the organisations supporting this year&rsquo;s conference.</p>
+                <div class="partner-grid">
+                    <div class="partner-card">
+                        <div class="partner-logo railei"><img src="railei-logo.png" alt="RailEI, Railway Engineering Institution, formerly known as the PWI"></div>
+                        <div class="partner-body">
+                            <h3>RailEI</h3>
+                            <p>RailEI, formerly the Permanent Way Institution, is the professional engineering institution for railway infrastructure and rail systems engineering, with a history going back to 1884. It offers membership for students and apprentices, routes to professional registration as EngTech, IEng and CEng, and continuing professional development. Dr Brian Counter, Technical Director, speaks on Wednesday at 12:10.</p>
+                            <a class="partner-link" href="https://www.railei.org/" target="_blank" rel="noopener">www.railei.org</a>
+                        </div>
+                    </div>
+                    <div class="partner-card">
+                        <div class="partner-logo spark"><img src="spark-logo.png" alt="SPARK, the rail knowledge hub"></div>
+                        <div class="partner-body">
+                            <h3>SPARK</h3>
+                            <p>SPARK is a free knowledge hub for the rail industry and its research community, managed by RSSB in collaboration with UIC. It holds more than 20,000 rail research records, from current and historical research to publications, reports and conference papers. Students can use it to raise their profile, showcase their research through the Academic Student Research series, and find other PhDs and MScs underway.</p>
+                            <p><strong>PhD students:</strong> during the conference we will invite every PhD student to add or update their project in the series using RSSB&rsquo;s short form. Questions: <a href="mailto:spark@rssb.co.uk">spark@rssb.co.uk</a></p>
+                            <a class="partner-link" href="https://www.sparkrail.org" target="_blank" rel="noopener">www.sparkrail.org</a>
+                        </div>
+                    </div>
                 </div>
             </section>
 
@@ -564,17 +642,7 @@
         <div class="tab-panel" role="tabpanel" id="programme" aria-labelledby="tab-programme" hidden>
             <section>
                 <h2>Programme</h2>
-                <div class="notice"><strong>Preliminary programme.</strong> This is a tentative outline. Session times, speakers and their slots are indicative and subject to change.</div>
-
-                <h3>Indicative Speakers</h3>
-                <p>There will be five external speakers providing technical and economic research and broader policy perspectives. Indicative speaker list:</p>
-                <ul class="speaker-list">
-                    <li>Luisa Moisio, Director of Research at the Rail Safety and Standards Board (RSSB)</li>
-                    <li>Speaker from the Office of Rail and Road (ORR) or the Department for Transport</li>
-                    <li>Professor Andrew Smith, Institute for Transport Studies, University of Leeds</li>
-                    <li>Speaker from the supply chain</li>
-                    <li>Speaker from a train operator</li>
-                </ul>
+                <div class="notice"><strong>Draft programme, subject to change.</strong> All sessions take place in the Edward Boyle Library, University of Leeds.</div>
 
                 <h3 class="day-heading">Day 1 &ndash; Tuesday 12th January 2027</h3>
                 <div class="table-wrap">
@@ -584,22 +652,20 @@
                         </thead>
                         <tbody>
                             <tr><th scope="rowgroup" rowspan="6" class="period">Morning</th><td class="time">09:00&ndash;09:30</td><td>Registration</td></tr>
-                            <tr><td class="time">09:30&ndash;09:40</td><td>Welcome &ndash; Organising Committee, University of Leeds</td></tr>
-                            <tr><td class="time">09:40&ndash;09:55</td><td>UK Rail Research &amp; Innovation Network (UKRRIN) <span class="tbc">TBC</span></td></tr>
-                            <tr><td class="time">09:55&ndash;10:55</td><td>Luisa Moisio &ndash; Director of Research at the Rail Safety and Standards Board (RSSB)</td></tr>
-                            <tr class="break"><td class="time">10:55&ndash;11:15</td><td>Coffee Break</td></tr>
-                            <tr><td class="time">11:15&ndash;12:30</td><td>Contributed Talks 1</td></tr>
+                            <tr><td class="time">09:30&ndash;09:40</td><td>Welcome<span class="sub">Organising Committee</span></td></tr>
+                            <tr><td class="time">09:40&ndash;09:55</td><td>UKRRIN: Paul Plummer<span class="sub">UK Rail Research and Innovation Network</span></td></tr>
+                            <tr><td class="time">09:55&ndash;10:35</td><td>Invited talk: Luisa Moisio<span class="sub">Director of Research, RSSB</span></td></tr>
+                            <tr class="break"><td class="time">10:35&ndash;10:55</td><td>Coffee break</td></tr>
+                            <tr><td class="time">10:55&ndash;12:35</td><td>Presentations 1<span class="sub">Track, crossings &amp; structures</span></td></tr>
 
-                            <tr><th scope="rowgroup" rowspan="8" class="period">Afternoon</th><td class="time">12:30&ndash;12:50</td><td>Industry session <span class="tbc">TBC</span></td></tr>
-                            <tr class="break"><td class="time">12:50&ndash;13:50</td><td>Lunch &amp; Poster Session</td></tr>
-                            <tr><td class="time">13:50&ndash;14:50</td><td>Professor Andrew Smith &ndash; Institute for Transport Studies, University of Leeds</td></tr>
-                            <tr class="break"><td class="time">14:50&ndash;15:15</td><td>Coffee Break</td></tr>
-                            <tr><td class="time">15:15&ndash;16:40</td><td>Contributed Talks 2</td></tr>
-                            <tr class="break"><td class="time">16:40&ndash;17:00</td><td>Coffee Break &amp; Poster Session</td></tr>
-                            <tr><td class="time">17:00&ndash;17:15</td><td>Industry session <span class="tbc">TBC</span></td></tr>
-                            <tr><td class="time">17:15</td><td>Close of Day 1</td></tr>
+                            <tr class="break"><th scope="rowgroup" rowspan="6" class="period">Afternoon</th><td class="time">12:35&ndash;13:40</td><td>Lunch</td></tr>
+                            <tr><td class="time">13:40&ndash;14:20</td><td>Invited talk: Prof. Andrew Smith<span class="sub">University of Leeds</span></td></tr>
+                            <tr><td class="time">14:20&ndash;15:40</td><td>Presentations 2<span class="sub">Wheel&ndash;rail interface &amp; operations</span></td></tr>
+                            <tr class="break"><td class="time">15:40&ndash;16:00</td><td>Coffee break</td></tr>
+                            <tr><td class="time">16:00&ndash;17:00</td><td>Poster session</td></tr>
+                            <tr><td class="time">17:00</td><td>Close of day one</td></tr>
 
-                            <tr><th scope="rowgroup" class="period">Evening</th><td class="time">18:00&ndash;</td><td>Conference Dinner <span class="tbc">TBC</span></td></tr>
+                            <tr><th scope="rowgroup" class="period">Evening</th><td class="time">18:00</td><td>Conference dinner<span class="sub">Details to be confirmed</span></td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -611,17 +677,79 @@
                             <tr><th scope="col"></th><th scope="col">Time</th><th scope="col">Session</th></tr>
                         </thead>
                         <tbody>
-                            <tr><th scope="rowgroup" rowspan="3" class="period">Morning</th><td class="time">09:30&ndash;11:00</td><td>Contributed Talks 3</td></tr>
-                            <tr class="break"><td class="time">11:00&ndash;11:30</td><td>Coffee Break &amp; Poster Session</td></tr>
-                            <tr><td class="time">11:30&ndash;12:30</td><td>Speaker from the Office of Rail and Road (ORR) or the Department for Transport <span class="tbc">TBC</span></td></tr>
+                            <tr><th scope="rowgroup" rowspan="3" class="period">Morning</th><td class="time">09:30&ndash;11:10</td><td>Presentations 3<span class="sub">Data, digital &amp; systems</span></td></tr>
+                            <tr class="break"><td class="time">11:10&ndash;11:30</td><td>Coffee break</td></tr>
+                            <tr><td class="time">11:30&ndash;12:10</td><td>Invited talk: Tim Griffiths<span class="sub">Deputy Director for Economics and Finance, Office of Rail and Road</span></td></tr>
 
-                            <tr class="break"><th scope="rowgroup" rowspan="5" class="period">Afternoon</th><td class="time">12:30&ndash;13:30</td><td>Lunch &amp; Poster Session</td></tr>
-                            <tr><td class="time">13:30&ndash;14:30</td><td>Speaker from the supply chain <span class="tbc">TBC</span></td></tr>
-                            <tr class="break"><td class="time">14:30&ndash;15:00</td><td>Coffee Break</td></tr>
-                            <tr><td class="time">15:00&ndash;16:00</td><td>Speaker from a train operator <span class="tbc">TBC</span></td></tr>
-                            <tr><td class="time">16:00&ndash;16:30</td><td>Closing remarks</td></tr>
+                            <tr><th scope="rowgroup" rowspan="7" class="period">Afternoon</th><td class="time">12:10&ndash;12:30</td><td>RailEI: membership, professional registration and CPD<span class="sub">Dr Brian Counter, Technical Director, RailEI</span></td></tr>
+                            <tr class="break"><td class="time">12:30&ndash;13:20</td><td>Lunch</td></tr>
+                            <tr><td class="time">13:20&ndash;14:40</td><td>Presentations 4<span class="sub">Economics &amp; policy</span></td></tr>
+                            <tr><td class="time">14:40&ndash;15:20</td><td>Siemens Mobility: Matthew Radford<span class="sub">Senior Support Engineer, Siemens Mobility &middot; Talk title to be confirmed</span></td></tr>
+                            <tr class="break"><td class="time">15:20&ndash;15:40</td><td>Coffee break</td></tr>
+                            <tr><td class="time">15:40&ndash;16:20</td><td>Invited talk: Rob Warnes (to be confirmed)<span class="sub">Northern</span></td></tr>
+                            <tr><td class="time">16:20&ndash;16:50</td><td>Closing remarks and awards<span class="sub">Organising Committee</span></td></tr>
                         </tbody>
                     </table>
+                </div>
+            </section>
+
+            <section>
+                <h2>Our Partners</h2>
+                <p>We are grateful to the organisations supporting this year&rsquo;s conference.</p>
+                <div class="partner-grid">
+                    <div class="partner-card">
+                        <div class="partner-logo railei"><img src="railei-logo.png" alt="RailEI, Railway Engineering Institution, formerly known as the PWI"></div>
+                        <div class="partner-body">
+                            <h3>RailEI</h3>
+                            <p>RailEI, formerly the Permanent Way Institution, is the professional engineering institution for railway infrastructure and rail systems engineering, with a history going back to 1884. It offers membership for students and apprentices, routes to professional registration as EngTech, IEng and CEng, and continuing professional development. Dr Brian Counter, Technical Director, speaks on Wednesday at 12:10.</p>
+                            <a class="partner-link" href="https://www.railei.org/" target="_blank" rel="noopener">www.railei.org</a>
+                        </div>
+                    </div>
+                    <div class="partner-card">
+                        <div class="partner-logo spark"><img src="spark-logo.png" alt="SPARK, the rail knowledge hub"></div>
+                        <div class="partner-body">
+                            <h3>SPARK</h3>
+                            <p>SPARK is a free knowledge hub for the rail industry and its research community, managed by RSSB in collaboration with UIC. It holds more than 20,000 rail research records, from current and historical research to publications, reports and conference papers. Students can use it to raise their profile, showcase their research through the Academic Student Research series, and find other PhDs and MScs underway.</p>
+                            <p><strong>PhD students:</strong> during the conference we will invite every PhD student to add or update their project in the series using RSSB&rsquo;s short form. Questions: <a href="mailto:spark@rssb.co.uk">spark@rssb.co.uk</a></p>
+                            <a class="partner-link" href="https://www.sparkrail.org" target="_blank" rel="noopener">www.sparkrail.org</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>Invited Speakers</h2>
+                <div class="speaker-grid">
+                    <div class="speaker-card">
+                        <h4>Luisa Moisio</h4>
+                        <div class="role">Director of Research, Rail Safety and Standards Board</div>
+                        <p>Luisa joined RSSB in 2005 and became Head of Programme Strategy and Analysis for Research and Development in 2013 and R&amp;D Programme Director in 2017, leading a cross-industry research programme funded by the Department for Transport. She has worked across engineering, operations and sustainability topics, has served on the organising committee of the World Congress on Railway Research, and has been closely involved in UKRRIN since 2022. Her background is in analysis and consulting, with an MSc in Decision Science and Operational Research.</p>
+                    </div>
+                    <div class="speaker-card">
+                        <h4>Prof. Andrew Smith</h4>
+                        <div class="role">Professor of Transport Performance and Economics, University of Leeds</div>
+                        <p>Andrew is Professor of Transport Performance and Economics at the Institute for Transport Studies and Leeds University Business School, where he leads the Institute&rsquo;s Rail Research Theme. His research covers regulatory economics, industry structure, econometric cost modelling, efficiency analysis and benchmarking, and rail economics and incentives for innovation. He has been seconded to the Office of Rail and Road to support econometric benchmarking and track access charges, has advised Ofwat on benchmarking since 2013, and sits on the advisory board of the Italian Transport Regulation Authority. He is Editor of the Journal of Transport Economics and Policy. Before his PhD at the University of Cambridge, he worked as an economist at Coopers &amp; Lybrand and Deloitte and in financial strategy at the BBC.</p>
+                    </div>
+                    <div class="speaker-card">
+                        <h4>Tim Griffiths</h4>
+                        <div class="role">Deputy Director for Economics and Finance, Office of Rail and Road</div>
+                        <p>Tim is Deputy Director for Economics and Finance at the Office of Rail and Road and an alumnus of the University of Leeds. Full biography to follow.</p>
+                    </div>
+                    <div class="speaker-card">
+                        <h4>Dr Brian Counter</h4>
+                        <div class="role">Technical Director, RailEI</div>
+                        <p>Brian was appointed Technical Director of the RailEI in 2013 after 34 years in the railway, starting with British Rail. He has held senior posts in the public and private sectors, including Regional Director (Midland) for Balfour Beatty Rail Maintenance and Engineering Adviser to the UK Government Rail Regulator. He holds a PhD in Railways and is a Chartered Engineer and Fellow of RailEI, ICE and HEA. Brian will cover the benefits of RailEI membership, the routes to Professional Registration and CPD opportunities.</p>
+                    </div>
+                    <div class="speaker-card">
+                        <h4>Matthew Radford</h4>
+                        <div class="role">Senior Support Engineer, Siemens Mobility</div>
+                        <p>Matt is a Senior Support Engineer based in Derby and one of the Programme Management Leads for the Siemens Mobility CFP cohort. He has extensive knowledge of the monitoring equipment installed on the network to support train operators across the UK, and is currently working on the ETCS on-board retrofit programme for UK freight.</p>
+                    </div>
+                    <div class="speaker-card">
+                        <h4>Rob Warnes</h4>
+                        <div class="role">Northern &middot; to be confirmed</div>
+                        <p>Biography to follow.</p>
+                    </div>
                 </div>
             </section>
         </div>
